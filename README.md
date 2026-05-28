@@ -26,6 +26,9 @@ git clone https://github.com/PouyaAzhkan/PopCorn
 # went to Folder
 cd PopCorn 
 
+# install Packages
+npm i 
+
 # run Project
 npm run dev
 
